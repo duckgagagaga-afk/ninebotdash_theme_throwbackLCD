@@ -6,12 +6,12 @@ import Foundation
 
 // @ninebot-theme
 // id: throwback_lcd
-// version: 1.0.2
+// version: 1.0.3
 // minAppVersion: 1.7.0
 // name: 复古单色液晶
 // shortTag: 复古液晶
 // subtitle: 三时段白背光LCD · 48段弧形功率 · 极简导航与天气
-// description: 专为 5 寸屏 (848×480) 打造的复古白背光单色段码液晶仪表主题：还原导光板背光梯度、玻璃视差投影、ITO 电极鬼影与微磨砂质感；按日出日落自动切换白天/傍晚/夜间三套光学参数；集成 10 段弧形电量、高辨识大号车速、左侧极简转向导航、右侧单色天气（夜间自动切弯月）、48 段垂直切格弧形功率条、实时电压/挡位、续航、闪烁冒号时钟及右下胎压气温。
+// description: 专为 5 寸屏 (848×480) 打造的复古白背光单色段码液晶仪表主题：还原导光板背光梯度、玻璃视差投影、ITO 电极鬼影与表壳内壁凹陷阴影；按日出日落自动切换白天/傍晚/夜间三套光学参数；集成 10 段弧形电量、高辨识大号车速、左侧极简转向导航、右侧单色天气（夜间自动切弯月）、48 段垂直切格弧形功率条、实时电压/挡位、续航、闪烁冒号时钟及右下胎压气温。
 // author: @duckgagagaga-afk
 // authorUrl: https://github.com/duckgagagaga-afk
 // license: GPL-3.0-only
@@ -4663,22 +4663,6 @@ public func drawThrowbackLcdTheme(
             locations: [0.0, 1.0]
         )
     }
-
-    // Matte LGP Diffuser Micro-Grain Texture (bundled PNG asset)
-    canvas.drawImage(
-        name: "lgp_grain",
-        cx: 424.0,
-        cy: 264.0,
-        width: 840.0,
-        height: 424.0,
-        anchorX: 0.5,
-        anchorY: 0.5,
-        rotationDeg: 0.0,
-        scaleX: 1.0,
-        scaleY: 1.0,
-        alpha: dLerp(0.055, 0.078, opt.amb),
-        additive: false
-    )
 
     // Layer 2: Recessed Faceplate Mask Inner Shadow
     canvas.save()
