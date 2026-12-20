@@ -6,7 +6,7 @@ import Foundation
 
 // @ninebot-theme
 // id: throwback_lcd
-// version: 1.0.1
+// version: 1.0.2
 // minAppVersion: 1.7.0
 // name: 复古单色液晶
 // shortTag: 复古液晶
@@ -4380,7 +4380,7 @@ public func drawThrowbackLcdTheme(
     var lowBat = false
     if let pct = bat.percent {
         let clampedPct = iClamp(pct, 0, 100)
-        litBars = clampedPct <= 0 ? 0 : iMin(10, ceilInt(toDouble(clampedPct) / 10.0))
+        litBars = iMin(10, (clampedPct + 5) / 10)
         lowBat = clampedPct > 0 && clampedPct <= 10
     }
     let lowBatBlink = lowBat ? (dSin(nowSec * DASH_PI * 3.2) > -0.15 ? 1.0 : 0.0) : 1.0

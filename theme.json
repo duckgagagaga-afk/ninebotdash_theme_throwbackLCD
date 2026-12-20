@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "throwback_lcd",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.7.0",
   "name": "复古单色液晶",
   "shortTag": "复古液晶",
